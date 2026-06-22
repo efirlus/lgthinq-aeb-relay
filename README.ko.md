@@ -120,6 +120,16 @@ environment:
 릴레이는 기본적으로 request log를 저장하지 않고, `AEB_LOG_LEVEL`을 바꾸지 않는 한
 warning/error만 출력합니다.
 
+## MQTT 실시간 푸시
+
+LG ThinQ Bridge에는 AndroidEdgeBridge의 MQTT 기능을 요구하는 beta
+"Realtime Push" 옵션이 있습니다. 이 릴레이는 아직 MQTT bridge 기능을 구현하지
+않았습니다.
+
+이 릴레이를 사용할 때는 해당 beta 옵션을 꺼두세요. polling과 제어는 정상 동작합니다.
+옵션을 켜도 드라이버는 polling으로 fallback해야 하지만, 이 릴레이를 통해 실시간
+push가 연결되지는 않습니다.
+
 ## 보안 메모
 
 이 프로그램은 LAN HTTP 릴레이입니다. 신뢰할 수 있는 홈 네트워크 또는

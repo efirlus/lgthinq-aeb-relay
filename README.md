@@ -120,6 +120,15 @@ LG state schema.
 The relay does not store request logs by default and logs only warnings/errors
 unless `AEB_LOG_LEVEL` is changed.
 
+## MQTT Realtime Push
+
+LG ThinQ Bridge has a beta "Realtime Push" option that requires MQTT support in
+AndroidEdgeBridge. This relay does **not** implement that MQTT bridge yet.
+
+Keep that beta option disabled when using this relay. Polling and control still
+work normally. If the option is enabled, the driver should fall back to polling,
+but realtime push will not connect through this relay.
+
 ## Security Notes
 
 This program is a LAN HTTP relay. Keep it reachable only from your trusted home
