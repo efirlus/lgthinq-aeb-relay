@@ -4,7 +4,7 @@
 
 SmartThings Edge 드라이버용 서버형 AndroidEdgeBridge 호환 릴레이입니다.
 
-이 프로젝트는 기존 **LG ThinQ Bridge** SmartThings Edge 드라이버를 그대로
+이 프로젝트는 기존 **[LG ThinQ Bridge](https://cafe.naver.com/dothesmartthings)** SmartThings Edge 드라이버를 그대로
 사용하되, Android EdgeBridge를 제공하기 위해 안드로이드 폰, 태블릿, 에뮬레이터를
 계속 켜두고 싶지 않은 사용자를 위한 것입니다.
 
