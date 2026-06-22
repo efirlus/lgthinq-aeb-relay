@@ -1,0 +1,15 @@
+services:
+  lgthinq-aeb-relay:
+    build:
+      context: https://github.com/efirlus/lgthinq-aeb-relay.git#main
+      dockerfile: Dockerfile
+    image: lgthinq-aeb-relay:latest
+    container_name: lgthinq-aeb-relay
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      AEB_PORT: "8080"
+      AEB_LOG_LEVEL: "WARNING"
+      # Set this only when auto-detection advertises the wrong interface.
+      # AEB_ADVERTISE_IP: "192.168.1.10"
+      # AEB_ALLOWED_HOSTS: "*.lgthinq.com,lgthinq.com"
