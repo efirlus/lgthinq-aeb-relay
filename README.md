@@ -1,5 +1,7 @@
 # LG ThinQ AEB Relay
 
+[한국어](README.ko.md)
+
 Server-side AndroidEdgeBridge-compatible relay for SmartThings Edge drivers.
 
 This is intended for users who already install the existing **LG ThinQ Bridge**
